@@ -1,0 +1,22 @@
+import { Component, OnInit } from "@angular/core";
+import { InvoiceService } from "../../services/invoice";
+import { Invoice } from "../../model/Invoice";
+import { firstValueFrom } from "rxjs";
+import { CompanyView } from "../company-view/company-view";
+import { InvoiceDetail } from "../invoice-detail/invoice-detail";
+
+@Component({
+  selector: "app-invoice",
+  imports: [CompanyView, InvoiceDetail],
+  templateUrl: "./invoice.html",
+  styleUrls: ["./invoice.css"],
+})
+export class InvoiceComponent implements OnInit {
+  invoice!: Invoice;
+
+  constructor(private service: InvoiceService) {}
+
+  ngOnInit(): void {
+    this.invoice = this.service.getInvoice();
+  }
+}

@@ -1,0 +1,19 @@
+@for (company of companies; track company.ruc) {
+  <div class="company-card">
+      <h3 class="company-title">📄 Empresa</h3>
+      <ul class="list-group">
+          <li class="list-group-item">
+              <strong>RUC:</strong> {{ company.ruc }}
+          </li>
+          <li class="list-group-item">
+              <strong>Nombre:</strong> {{ company.name }}
+          </li>
+          <li class="list-group-item">
+              <strong>Dirección:</strong>
+              {{ company.address.city }} - {{ company.address.principalStreet }}
+              {{ company.address.code }}
+              {{ company.address.secondaryStreet }}
+          </li>
+      </ul>
+  </div>
+}

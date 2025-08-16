@@ -1,0 +1,25 @@
+<div class="container">
+    <div class="card my-2">
+        <div class="card-header">
+            <h2>FACTURA</h2>
+        </div>
+        <div class="card-body">
+            
+            <div>
+                <ul class="list-group">
+                    <li class="list-group-item">No. {{invoice.id}}</li>
+                    <li class="list-group-item">Cantidad de Productos {{invoice.getTotalCantidad()}}</li>
+                </ul>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <company-view [companies]="invoice.companies"></company-view>
+                </div>
+            </div>
+            <div class="card my-1">
+                <invoice-detail [items]="invoice.items"></invoice-detail>
+            </div>
+        </div>
+    </div>
+</div>
+

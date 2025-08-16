@@ -1,0 +1,30 @@
+.company-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.company-title {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #2a7ae2;
+  margin-bottom: 15px;
+}
+
+.list-group-item {
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.list-group-item strong {
+  color: #444;
+}
